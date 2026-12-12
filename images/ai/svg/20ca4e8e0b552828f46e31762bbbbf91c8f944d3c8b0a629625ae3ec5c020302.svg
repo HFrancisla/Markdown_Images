@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-label="发布订阅与竞争消费">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4.5 L0 9 Z" fill="#718298"/></marker></defs>
+<rect width="760" height="340" rx="14" fill="#ffffff"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<text x="26" y="36" font-size="22" fill="#172b42" text-anchor="start" font-weight="600">发布订阅与竞争消费</text>
+<text x="26" y="60" font-size="13" fill="#53667e" text-anchor="start" font-weight="400">区别在于消息进入多少个队列，而不是消费者的数量</text>
+<text x="193" y="92" font-size="15" fill="#172b42" text-anchor="middle" font-weight="600">发布订阅：每个独立业务收到一份</text>
+<text x="568" y="92" font-size="15" fill="#172b42" text-anchor="middle" font-weight="600">竞争消费：同类 Worker 分担任务</text>
+<polyline points="380,83 380,302" fill="none" stroke="#d5dfe9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="118" y="109" width="150" height="40" rx="8" fill="#fff3df" stroke="#a85a0a" stroke-width="1.4"/>
+<text x="193.0" y="134.0" font-size="15" fill="#a85a0a" text-anchor="middle" font-weight="600">Exchange</text>
+<rect x="493" y="109" width="150" height="40" rx="8" fill="#fff3df" stroke="#a85a0a" stroke-width="1.4"/>
+<text x="568.0" y="134.0" font-size="15" fill="#a85a0a" text-anchor="middle" font-weight="600">共享 Queue</text>
+<rect x="22" y="184" width="108" height="40" rx="8" fill="#fff3df" stroke="#a85a0a" stroke-width="1.4"/>
+<text x="76.0" y="209.0" font-size="15" fill="#a85a0a" text-anchor="middle" font-weight="600">通知队列</text>
+<rect x="22" y="254" width="108" height="40" rx="8" fill="#e7f6ed" stroke="#157447" stroke-width="1.4"/>
+<text x="76.0" y="279.0" font-size="15" fill="#157447" text-anchor="middle" font-weight="600">通知服务</text>
+<polyline points="193,149 193,165 76,165 76,184" fill="none" stroke="#718298" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="76,224 76,254" fill="none" stroke="#718298" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="138" y="184" width="108" height="40" rx="8" fill="#fff3df" stroke="#a85a0a" stroke-width="1.4"/>
+<text x="192.0" y="209.0" font-size="15" fill="#a85a0a" text-anchor="middle" font-weight="600">统计队列</text>
+<rect x="138" y="254" width="108" height="40" rx="8" fill="#e7f6ed" stroke="#157447" stroke-width="1.4"/>
+<text x="192.0" y="279.0" font-size="15" fill="#157447" text-anchor="middle" font-weight="600">统计服务</text>
+<polyline points="193,149 193,165 192,165 192,184" fill="none" stroke="#718298" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="192,224 192,254" fill="none" stroke="#718298" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="254" y="184" width="108" height="40" rx="8" fill="#fff3df" stroke="#a85a0a" stroke-width="1.4"/>
+<text x="308.0" y="209.0" font-size="15" fill="#a85a0a" text-anchor="middle" font-weight="600">积分队列</text>
+<rect x="254" y="254" width="108" height="40" rx="8" fill="#e7f6ed" stroke="#157447" stroke-width="1.4"/>
+<text x="308.0" y="279.0" font-size="15" fill="#157447" text-anchor="middle" font-weight="600">积分服务</text>
+<polyline points="193,149 193,165 308,165 308,184" fill="none" stroke="#718298" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="308,224 308,254" fill="none" stroke="#718298" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="399" y="254" width="108" height="40" rx="8" fill="#e7f6ed" stroke="#157447" stroke-width="1.4"/>
+<text x="453.0" y="279.0" font-size="15" fill="#157447" text-anchor="middle" font-weight="600">Worker 1</text>
+<polyline points="568,149 568,207 453,207 453,254" fill="none" stroke="#718298" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="515" y="254" width="108" height="40" rx="8" fill="#e7f6ed" stroke="#157447" stroke-width="1.4"/>
+<text x="569.0" y="279.0" font-size="15" fill="#157447" text-anchor="middle" font-weight="600">Worker 2</text>
+<polyline points="568,149 568,207 569,207 569,254" fill="none" stroke="#718298" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="631" y="254" width="108" height="40" rx="8" fill="#e7f6ed" stroke="#157447" stroke-width="1.4"/>
+<text x="685.0" y="279.0" font-size="15" fill="#157447" text-anchor="middle" font-weight="600">Worker 3</text>
+<polyline points="568,149 568,207 685,207 685,254" fill="none" stroke="#718298" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="26" y="324" font-size="12" fill="#53667e" text-anchor="start" font-weight="400">同一个队列中的某次投递交给一个消费者；故障重投递仍可能重复执行。</text>
+</g></svg>
