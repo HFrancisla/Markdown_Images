@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 328" width="760" height="328" role="img" aria-label="Python 应用与 RabbitMQ 的协议关系">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4.5 L0 9 Z" fill="#718298"/></marker></defs>
+<rect width="760" height="328" rx="14" fill="#ffffff"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<text x="26" y="36" font-size="22" fill="#172b42" text-anchor="start" font-weight="600">Python 应用与 RabbitMQ 的协议关系</text>
+<text x="26" y="60" font-size="13" fill="#53667e" text-anchor="start" font-weight="400">RabbitMQ 是服务软件，AMQP 0-9-1 是通信协议</text>
+<rect x="190" y="82" width="380" height="44" rx="8" fill="#e7f6ed" stroke="#157447" stroke-width="1.4"/>
+<text x="380.0" y="100.0" font-size="15" fill="#157447" text-anchor="middle" font-weight="600">Python 业务应用</text>
+<text x="380.0" y="118.0" font-size="12" fill="#157447" text-anchor="middle" font-weight="400">订单服务 / AI Worker</text>
+<polyline points="380,126 380,137" fill="none" stroke="#718298" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="190" y="137" width="380" height="44" rx="8" fill="#eaf3ff" stroke="#2167b1" stroke-width="1.4"/>
+<text x="380.0" y="155.0" font-size="15" fill="#2167b1" text-anchor="middle" font-weight="600">Python 客户端</text>
+<text x="380.0" y="173.0" font-size="12" fill="#2167b1" text-anchor="middle" font-weight="400">pika / aio-pika</text>
+<polyline points="380,181 380,192" fill="none" stroke="#718298" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="190" y="192" width="380" height="44" rx="8" fill="#f1f5f9" stroke="#53667e" stroke-width="1.4"/>
+<text x="380.0" y="210.0" font-size="15" fill="#53667e" text-anchor="middle" font-weight="600">AMQP 0-9-1</text>
+<text x="380.0" y="228.0" font-size="12" fill="#53667e" text-anchor="middle" font-weight="400">TCP 上传输协议命令与消息</text>
+<polyline points="380,236 380,247" fill="none" stroke="#718298" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="190" y="247" width="380" height="44" rx="8" fill="#fff3df" stroke="#a85a0a" stroke-width="1.4"/>
+<text x="380.0" y="265.0" font-size="15" fill="#a85a0a" text-anchor="middle" font-weight="600">RabbitMQ Server</text>
+<text x="380.0" y="283.0" font-size="12" fill="#a85a0a" text-anchor="middle" font-weight="400">Exchange / Binding / Queue</text>
+<text x="26" y="312" font-size="12" fill="#53667e" text-anchor="start" font-weight="400">客户端封装协议操作，应用无需自行构造网络报文。</text>
+</g></svg>
