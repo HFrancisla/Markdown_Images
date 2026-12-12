@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img" aria-label="请求响应与后台完成时间">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4.5 L0 9 Z" fill="#718298"/></marker></defs>
+<rect width="760" height="320" rx="14" fill="#ffffff"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<text x="26" y="36" font-size="22" fill="#172b42" text-anchor="start" font-weight="600">请求响应与后台完成时间</text>
+<text x="26" y="60" font-size="13" fill="#53667e" text-anchor="start" font-weight="400">00.1 首次运行：同步 750.7 ms，异步响应 50.2 ms，后台全部完成 550.4 ms</text>
+<polyline points="140.0,88 140.0,265" fill="none" stroke="#e4eaf1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="140.0" y="281" font-size="11" fill="#53667e" text-anchor="middle" font-weight="400">0</text>
+<polyline points="178.0,88 178.0,265" fill="none" stroke="#e4eaf1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="178.0" y="281" font-size="11" fill="#53667e" text-anchor="middle" font-weight="400">50</text>
+<polyline points="330.0,88 330.0,265" fill="none" stroke="#e4eaf1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330.0" y="281" font-size="11" fill="#53667e" text-anchor="middle" font-weight="400">250</text>
+<polyline points="520.0,88 520.0,265" fill="none" stroke="#e4eaf1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520.0" y="281" font-size="11" fill="#53667e" text-anchor="middle" font-weight="400">500</text>
+<polyline points="710.0,88 710.0,265" fill="none" stroke="#e4eaf1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="710.0" y="281" font-size="11" fill="#53667e" text-anchor="middle" font-weight="400">750</text>
+<text x="123" y="129" font-size="13" fill="#53667e" text-anchor="end" font-weight="400">同步请求</text>
+<text x="123" y="180" font-size="13" fill="#53667e" text-anchor="end" font-weight="400">异步请求</text>
+<text x="123" y="217" font-size="13" fill="#53667e" text-anchor="end" font-weight="400">通知线程</text>
+<text x="123" y="254" font-size="13" fill="#53667e" text-anchor="end" font-weight="400">统计线程</text>
+<rect x="140.0" y="114" width="38.0" height="28" rx="4" fill="#eaf3ff" stroke="#2167b1" stroke-width="1.4"/>
+<rect x="178.0" y="114" width="380.0" height="28" rx="4" fill="#fff3df" stroke="#a85a0a" stroke-width="1.4"/>
+<text x="368.0" y="132" font-size="12" fill="#a85a0a" text-anchor="middle" font-weight="400">通知 500 ms</text>
+<rect x="558.0" y="114" width="152.0" height="28" rx="4" fill="#e7f6ed" stroke="#157447" stroke-width="1.4"/>
+<text x="634.0" y="132" font-size="12" fill="#157447" text-anchor="middle" font-weight="400">统计 200 ms</text>
+<rect x="140.0" y="165" width="38.0" height="28" rx="4" fill="#eaf3ff" stroke="#2167b1" stroke-width="1.4"/>
+<rect x="178.0" y="202" width="380.0" height="28" rx="4" fill="#fff3df" stroke="#a85a0a" stroke-width="1.4"/>
+<text x="368.0" y="220" font-size="12" fill="#a85a0a" text-anchor="middle" font-weight="400">通知</text>
+<rect x="178.0" y="239" width="152.0" height="28" rx="4" fill="#e7f6ed" stroke="#157447" stroke-width="1.4"/>
+<text x="254.0" y="257" font-size="12" fill="#157447" text-anchor="middle" font-weight="400">统计</text>
+<polyline points="178.0,151 178.0,195" fill="none" stroke="#157447" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="190.0" y="183" font-size="12" fill="#157447" text-anchor="start" font-weight="400">响应</text>
+<text x="720" y="281" font-size="11" fill="#53667e" text-anchor="middle" font-weight="400">ms</text>
+<text x="26" y="304" font-size="12" fill="#53667e" text-anchor="start" font-weight="400">蓝色为数据库写入。条形长度使用设定耗时，标题记录实测值。</text>
+</g></svg>
